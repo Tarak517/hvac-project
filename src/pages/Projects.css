@@ -1,0 +1,314 @@
+/* PAGE */
+.projects-page {
+  width: 100%;
+  background: #f8fafc;
+}
+
+/* HEADER */
+.projects-header {
+  text-align: center;
+  padding: 60px 20px 20px;
+}
+
+.projects-header h1 {
+  font-size: 48px;
+  color: #0f172a;
+  margin-bottom: 10px;
+}
+
+.projects-header p {
+  max-width: 750px;
+  margin: auto;
+  font-size: 18px;
+  color: #64748b;
+  line-height: 1.8;
+}
+
+/* LIST */
+.projects-list {
+  padding: 40px 8%;
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+}
+
+/* PROJECT BOX */
+.project-box {
+  display: flex;
+  gap: 25px;
+
+  background: white;
+  border-radius: 16px;
+
+  padding: 20px;
+
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+}
+
+/* IMAGE */
+.project-image {
+  width: 40%;
+  height: 260px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.project-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+
+  transition: opacity 0.8s ease;
+}
+
+/* CONTENT */
+.project-info {
+  width: 60%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.project-info h2 {
+  font-size: 26px;
+  margin-bottom: 8px;
+  color: #0f172a;
+}
+
+.project-info h4 {
+  color: #0E6F86;
+  margin-bottom: 12px;
+  font-size: 16px;
+}
+
+.project-info p {
+  color: #475569;
+  line-height: 1.7;
+}
+
+/* MOBILE */
+@media (max-width: 900px) {
+
+  .project-box {
+    flex-direction: column;
+  }
+
+  .project-image,
+  .project-info {
+    width: 100%;
+  }
+
+  .project-image {
+    height: 220px;
+  }
+
+  .projects-header h1 {
+    font-size: 34px;
+  }
+}.know-more-btn {
+  margin-top: 15px;
+
+  padding: 10px 18px;
+
+  background: #0E6F86;
+  color: white;
+
+  border: none;
+  border-radius: 8px;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  transition: 0.3s ease;
+  width: fit-content;
+}
+
+.know-more-btn {
+  margin-top: 15px;
+
+  padding: 10px 16px 10px 20px;
+
+  background: transparent;
+
+  border: 1.5px solid #0E6F86;
+
+  color: #0E6F86;
+
+  border-radius: 50px; /* oval shape */
+
+  font-size: 14px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  transition: 0.3s ease;
+
+  width: fit-content;
+}
+
+/* Hover effect */
+.know-more-btn:hover {
+  background: #0E6F86;
+  color: white;
+
+  transform: translateY(-2px);
+}
+
+/* Arrow inside circle */
+.arrow-circle {
+  width: 26px;
+  height: 26px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  border: 1.5px solid #0E6F86;
+
+  font-size: 14px;
+  transition: 0.3s ease;
+}
+
+/* Hover arrow effect */
+.know-more-btn:hover .arrow-circle {
+  background: white;
+  color: #0E6F86;
+
+  transform: translateX(4px);
+}
+.project-details {
+  margin-top: 15px;
+
+  padding: 15px;
+
+  background: #f1f5f9;
+
+  border-left: 3px solid #0E6F86;
+
+  border-radius: 10px;
+
+  font-size: 14px;
+
+  line-height: 1.7;
+
+  color: #334155;
+
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/*--------------------- enquiry button-------------*/
+/* ENDING SECTION */
+
+.projects-ending {
+  padding: 90px 20px;
+
+  text-align: center;
+
+  background: #f8fafc;
+}
+
+.projects-ending h2 {
+  font-size: 42px;
+
+  margin-bottom: 20px;
+
+  color: #0E6F86;
+}
+
+.projects-ending p {
+  max-width: 850px;
+
+  margin: auto;
+
+  font-size: 18px;
+
+  line-height: 1.8;
+
+  color: #475569;
+}
+
+/* BUTTON */
+
+.enquiry-btn {
+  margin-top: 35px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 10px;
+
+  padding: 14px 32px;
+
+  background: #0E6F86;
+
+  color: white;
+
+  border: 2px solid #0E6F86;
+
+  border-radius: 50px;
+
+  text-decoration: none;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  transition: all 0.3s ease;
+}
+
+/* HOVER */
+
+.enquiry-btn:hover {
+  background: transparent;
+
+  color: #0E6F86;
+
+  transform: translateY(-3px);
+
+  box-shadow: 0 8px 20px rgba(14, 111, 134, 0.2);
+}
+
+/* ARROW */
+
+.btn-arrow {
+  transition: transform 0.3s ease;
+}
+
+.enquiry-btn:hover .btn-arrow {
+  transform: translateX(5px);
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+  .projects-ending h2 {
+    font-size: 32px;
+  }
+
+  .projects-ending p {
+    font-size: 16px;
+  }
+}
